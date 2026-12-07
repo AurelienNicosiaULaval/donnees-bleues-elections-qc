@@ -8200,3 +8200,315 @@ Caused by error in `curl::curl_fetch_disk()`:
 2026-11-30T21:44:04.611Z,2026_map_count,pass,NA,electoral_districts,127 circonscriptions dans la liste officielle
 2026-11-30T21:44:04.613Z,result_status,pass,NA,results_candidate,final uniquement selon source
 2026-11-30T21:44:04.614Z,no_preliminary_elected,pass,NA,results_candidate,aucune élection annoncée sur la base d’un fichier préliminaire
+2026-12-07T22:06:23.099Z,acquisition,warning,src_22fefd6fc574,NA,HTTP 403
+2026-12-07T22:06:24.161Z,acquisition,warning,src_3bbf709ff718,NA,HTTP 403
+2026-12-07T22:06:27.203Z,acquisition,warning,src_fd99c43283f3,NA,HTTP 403
+2026-12-07T22:08:18.262Z,contribution_grain,info,src_54b914419613,NA,"Totaux annuels par personne et entité. Date de l’événement = campagne à la direction, pas date du versement. Aucune agrégation mensuelle construite."
+2026-12-07T22:08:55.432Z,by_elections:timestamp,pass,NA,by_elections,horodatage et capture présents
+2026-12-07T22:08:55.437Z,by_elections:provenance,pass,NA,by_elections,chaque source appartient au catalogue
+2026-12-07T22:08:55.438Z,by_elections:registered,pass,NA,by_elections,comptage entier non négatif
+2026-12-07T22:08:55.439Z,by_elections:valid_ballots,pass,NA,by_elections,comptage entier non négatif
+2026-12-07T22:08:55.440Z,by_elections:rejected_ballots,pass,NA,by_elections,comptage entier non négatif
+2026-12-07T22:08:55.440Z,by_elections:votes_cast,pass,NA,by_elections,comptage entier non négatif
+2026-12-07T22:08:55.441Z,by_elections:polls_counted,pass,NA,by_elections,comptage entier non négatif
+2026-12-07T22:08:55.442Z,by_elections:polls_total,pass,NA,by_elections,comptage entier non négatif
+2026-12-07T22:08:55.449Z,by_elections:ballots,pass,NA,by_elections,0 non-concordances; valides + rejetés = exprimés quand applicable
+2026-12-07T22:08:55.450Z,by_elections:turnout,pass,NA,by_elections,taux recalculé cohérent
+2026-12-07T22:08:55.450Z,candidate_statistics:timestamp,pass,NA,candidate_statistics,horodatage et capture présents
+2026-12-07T22:08:55.455Z,candidate_statistics:provenance,pass,NA,candidate_statistics,chaque source appartient au catalogue
+2026-12-07T22:08:55.456Z,candidates:timestamp,pass,NA,candidates,horodatage et capture présents
+2026-12-07T22:08:55.461Z,candidates:provenance,pass,NA,candidates,chaque source appartient au catalogue
+2026-12-07T22:08:55.466Z,candidates:key,pass,NA,candidates,candidate_id × snapshot_id
+2026-12-07T22:08:55.467Z,candidates_2012:timestamp,pass,NA,candidates_2012,horodatage et capture présents
+2026-12-07T22:08:55.472Z,candidates_2012:provenance,pass,NA,candidates_2012,chaque source appartient au catalogue
+2026-12-07T22:08:55.473Z,candidates_2012:key,pass,NA,candidates_2012,candidate_id × snapshot_id
+2026-12-07T22:08:55.474Z,district_crosswalk_2017_2026:timestamp,pass,NA,district_crosswalk_2017_2026,horodatage et capture présents
+2026-12-07T22:08:55.478Z,district_crosswalk_2017_2026:provenance,pass,NA,district_crosswalk_2017_2026,chaque source appartient au catalogue
+2026-12-07T22:08:55.479Z,district_indicators:timestamp,pass,NA,district_indicators,horodatage et capture présents
+2026-12-07T22:08:55.484Z,district_indicators:provenance,pass,NA,district_indicators,chaque source appartient au catalogue
+2026-12-07T22:08:55.485Z,district_map_changes_spatial:timestamp,pass,NA,district_map_changes_spatial,horodatage et capture présents
+2026-12-07T22:08:55.490Z,district_map_changes_spatial:provenance,pass,NA,district_map_changes_spatial,chaque source appartient au catalogue
+2026-12-07T22:08:55.490Z,election_calendar_2026:timestamp,pass,NA,election_calendar_2026,horodatage et capture présents
+2026-12-07T22:08:55.495Z,election_calendar_2026:provenance,pass,NA,election_calendar_2026,chaque source appartient au catalogue
+2026-12-07T22:08:55.496Z,election_expense_limits:timestamp,pass,NA,election_expense_limits,horodatage et capture présents
+2026-12-07T22:08:55.501Z,election_expense_limits:provenance,pass,NA,election_expense_limits,chaque source appartient au catalogue
+2026-12-07T22:08:55.502Z,elections:timestamp,pass,NA,elections,horodatage et capture présents
+2026-12-07T22:08:55.506Z,elections:provenance,pass,NA,elections,chaque source appartient au catalogue
+2026-12-07T22:08:55.507Z,elections:key,pass,NA,elections,election_id × snapshot_id
+2026-12-07T22:08:55.508Z,elections:registered,pass,NA,elections,comptage entier non négatif
+2026-12-07T22:08:55.509Z,elections:valid_ballots,pass,NA,elections,comptage entier non négatif
+2026-12-07T22:08:55.509Z,elections:rejected_ballots,pass,NA,elections,comptage entier non négatif
+2026-12-07T22:08:55.510Z,elections:votes_cast,pass,NA,elections,comptage entier non négatif
+2026-12-07T22:08:55.511Z,elections:polls_counted,pass,NA,elections,comptage entier non négatif
+2026-12-07T22:08:55.512Z,elections:polls_total,pass,NA,elections,comptage entier non négatif
+2026-12-07T22:08:55.519Z,elections:ballots,pass,NA,elections,0 non-concordances; valides + rejetés = exprimés quand applicable
+2026-12-07T22:08:55.520Z,elections:turnout,pass,NA,elections,taux recalculé cohérent
+2026-12-07T22:08:55.521Z,electoral_district_geometries:timestamp,pass,NA,electoral_district_geometries,horodatage et capture présents
+2026-12-07T22:08:55.525Z,electoral_district_geometries:provenance,pass,NA,electoral_district_geometries,chaque source appartient au catalogue
+2026-12-07T22:08:55.526Z,electoral_districts:timestamp,pass,NA,electoral_districts,horodatage et capture présents
+2026-12-07T22:08:55.531Z,electoral_districts:provenance,pass,NA,electoral_districts,chaque source appartient au catalogue
+2026-12-07T22:08:55.538Z,electoral_districts:key,pass,NA,electoral_districts,district_id × snapshot_id
+2026-12-07T22:08:55.539Z,finance_source_tables:timestamp,pass,NA,finance_source_tables,horodatage et capture présents
+2026-12-07T22:08:55.543Z,finance_source_tables:provenance,pass,NA,finance_source_tables,chaque source appartient au catalogue
+2026-12-07T22:08:55.544Z,financial_document_index:timestamp,pass,NA,financial_document_index,horodatage et capture présents
+2026-12-07T22:08:55.549Z,financial_document_index:provenance,pass,NA,financial_document_index,chaque source appartient au catalogue
+2026-12-07T22:08:55.550Z,historical_candidate_results:timestamp,pass,NA,historical_candidate_results,horodatage et capture présents
+2026-12-07T22:08:55.555Z,historical_candidate_results:provenance,pass,NA,historical_candidate_results,chaque source appartient au catalogue
+2026-12-07T22:08:55.555Z,historical_candidate_results:votes,pass,NA,historical_candidate_results,comptage entier non négatif
+2026-12-07T22:08:55.556Z,historical_district_results:timestamp,pass,NA,historical_district_results,horodatage et capture présents
+2026-12-07T22:08:55.561Z,historical_district_results:provenance,pass,NA,historical_district_results,chaque source appartient au catalogue
+2026-12-07T22:08:55.561Z,historical_district_results:registered,pass,NA,historical_district_results,comptage entier non négatif
+2026-12-07T22:08:55.562Z,historical_district_results:valid_ballots,pass,NA,historical_district_results,comptage entier non négatif
+2026-12-07T22:08:55.563Z,historical_district_results:rejected_ballots,pass,NA,historical_district_results,comptage entier non négatif
+2026-12-07T22:08:55.563Z,historical_district_results:votes_cast,pass,NA,historical_district_results,comptage entier non négatif
+2026-12-07T22:08:55.564Z,historical_district_results:polls_counted,pass,NA,historical_district_results,comptage entier non négatif
+2026-12-07T22:08:55.565Z,historical_district_results:polls_total,pass,NA,historical_district_results,comptage entier non négatif
+2026-12-07T22:08:55.572Z,historical_district_results:ballots,pass,NA,historical_district_results,0 non-concordances; valides + rejetés = exprimés quand applicable
+2026-12-07T22:08:55.573Z,historical_district_results:turnout,pass,NA,historical_district_results,taux recalculé cohérent
+2026-12-07T22:08:55.573Z,historical_party_results:timestamp,pass,NA,historical_party_results,horodatage et capture présents
+2026-12-07T22:08:55.578Z,historical_party_results:provenance,pass,NA,historical_party_results,chaque source appartient au catalogue
+2026-12-07T22:08:55.579Z,historical_party_results:votes,pass,NA,historical_party_results,comptage entier non négatif
+2026-12-07T22:08:55.579Z,historical_turnout:timestamp,pass,NA,historical_turnout,horodatage et capture présents
+2026-12-07T22:08:55.584Z,historical_turnout:provenance,pass,NA,historical_turnout,chaque source appartient au catalogue
+2026-12-07T22:08:55.585Z,historical_turnout:registered,pass,NA,historical_turnout,comptage entier non négatif
+2026-12-07T22:08:55.585Z,historical_turnout:valid_ballots,pass,NA,historical_turnout,comptage entier non négatif
+2026-12-07T22:08:55.586Z,historical_turnout:rejected_ballots,pass,NA,historical_turnout,comptage entier non négatif
+2026-12-07T22:08:55.587Z,historical_turnout:votes_cast,pass,NA,historical_turnout,comptage entier non négatif
+2026-12-07T22:08:55.587Z,historical_turnout:polls_counted,pass,NA,historical_turnout,comptage entier non négatif
+2026-12-07T22:08:55.588Z,historical_turnout:polls_total,pass,NA,historical_turnout,comptage entier non négatif
+2026-12-07T22:08:55.595Z,historical_turnout:ballots,pass,NA,historical_turnout,0 non-concordances; valides + rejetés = exprimés quand applicable
+2026-12-07T22:08:55.596Z,historical_turnout:turnout,pass,NA,historical_turnout,taux recalculé cohérent
+2026-12-07T22:08:55.597Z,parties:timestamp,pass,NA,parties,horodatage et capture présents
+2026-12-07T22:08:55.601Z,parties:provenance,pass,NA,parties,chaque source appartient au catalogue
+2026-12-07T22:08:55.602Z,party_authorization_history:timestamp,pass,NA,party_authorization_history,horodatage et capture présents
+2026-12-07T22:08:55.606Z,party_authorization_history:provenance,pass,NA,party_authorization_history,chaque source appartient au catalogue
+2026-12-07T22:08:55.607Z,party_officials:timestamp,pass,NA,party_officials,horodatage et capture présents
+2026-12-07T22:08:55.612Z,party_officials:provenance,pass,NA,party_officials,chaque source appartient au catalogue
+2026-12-07T22:08:55.613Z,party_public_funding:timestamp,pass,NA,party_public_funding,horodatage et capture présents
+2026-12-07T22:08:55.617Z,party_public_funding:provenance,pass,NA,party_public_funding,chaque source appartient au catalogue
+2026-12-07T22:08:55.618Z,political_contributions_aggregated:timestamp,pass,NA,political_contributions_aggregated,horodatage et capture présents
+2026-12-07T22:08:55.622Z,political_contributions_aggregated:provenance,pass,NA,political_contributions_aggregated,chaque source appartient au catalogue
+2026-12-07T22:08:55.623Z,political_contributions_city:timestamp,pass,NA,political_contributions_city,horodatage et capture présents
+2026-12-07T22:08:55.628Z,political_contributions_city:provenance,pass,NA,political_contributions_city,chaque source appartient au catalogue
+2026-12-07T22:08:55.629Z,polling_candidate_links:timestamp,pass,NA,polling_candidate_links,horodatage et capture présents
+2026-12-07T22:08:55.634Z,polling_candidate_links:provenance,pass,NA,polling_candidate_links,chaque source appartient au catalogue
+2026-12-07T22:08:55.642Z,polling_division_results:timestamp,pass,NA,polling_division_results,horodatage et capture présents
+2026-12-07T22:08:55.726Z,polling_division_results:provenance,pass,NA,polling_division_results,chaque source appartient au catalogue
+2026-12-07T22:08:56.843Z,polling_division_results:key,pass,NA,polling_division_results,polling_unit_id × candidate_id × snapshot_id
+2026-12-07T22:08:56.860Z,polling_division_results:votes,pass,NA,polling_division_results,comptage entier non négatif
+2026-12-07T22:08:56.861Z,polling_summary_fields:timestamp,pass,NA,polling_summary_fields,horodatage et capture présents
+2026-12-07T22:08:56.870Z,polling_summary_fields:provenance,pass,NA,polling_summary_fields,chaque source appartient au catalogue
+2026-12-07T22:08:56.874Z,polling_units:timestamp,pass,NA,polling_units,horodatage et capture présents
+2026-12-07T22:08:56.891Z,polling_units:provenance,pass,NA,polling_units,chaque source appartient au catalogue
+2026-12-07T22:08:56.979Z,polling_units:key,pass,NA,polling_units,polling_unit_id × snapshot_id
+2026-12-07T22:08:56.981Z,polling_units:registered,pass,NA,polling_units,comptage entier non négatif
+2026-12-07T22:08:56.983Z,polling_units:valid_ballots,pass,NA,polling_units,comptage entier non négatif
+2026-12-07T22:08:56.985Z,polling_units:rejected_ballots,pass,NA,polling_units,comptage entier non négatif
+2026-12-07T22:08:56.987Z,polling_units:votes_cast,pass,NA,polling_units,comptage entier non négatif
+2026-12-07T22:08:56.997Z,polling_units:ballots,pass,NA,polling_units,0 non-concordances; valides + rejetés = exprimés quand applicable
+2026-12-07T22:08:56.998Z,registered_electors:timestamp,pass,NA,registered_electors,horodatage et capture présents
+2026-12-07T22:08:57.003Z,registered_electors:provenance,pass,NA,registered_electors,chaque source appartient au catalogue
+2026-12-07T22:08:57.005Z,registered_electors:key,pass,NA,registered_electors,election_id × district_id × snapshot_id
+2026-12-07T22:08:57.008Z,result_source_fields:timestamp,pass,NA,result_source_fields,horodatage et capture présents
+2026-12-07T22:08:57.026Z,result_source_fields:provenance,pass,NA,result_source_fields,chaque source appartient au catalogue
+2026-12-07T22:08:57.027Z,results_candidate:timestamp,pass,NA,results_candidate,horodatage et capture présents
+2026-12-07T22:08:57.039Z,results_candidate:provenance,pass,NA,results_candidate,chaque source appartient au catalogue
+2026-12-07T22:08:57.054Z,results_candidate:key,pass,NA,results_candidate,election_id × district_id × candidate_id × snapshot_id
+2026-12-07T22:08:57.055Z,results_candidate:votes,pass,NA,results_candidate,comptage entier non négatif
+2026-12-07T22:08:57.056Z,results_candidate_2026:timestamp,pass,NA,results_candidate_2026,horodatage et capture présents
+2026-12-07T22:08:57.063Z,results_candidate_2026:provenance,pass,NA,results_candidate_2026,chaque source appartient au catalogue
+2026-12-07T22:08:57.064Z,results_candidate_2026:votes,pass,NA,results_candidate_2026,comptage entier non négatif
+2026-12-07T22:08:57.065Z,results_party:timestamp,pass,NA,results_party,horodatage et capture présents
+2026-12-07T22:08:57.069Z,results_party:provenance,pass,NA,results_party,chaque source appartient au catalogue
+2026-12-07T22:08:57.071Z,results_party:key,pass,NA,results_party,election_id × party_id × snapshot_id
+2026-12-07T22:08:57.072Z,results_party:votes,pass,NA,results_party,comptage entier non négatif
+2026-12-07T22:08:57.072Z,results_party_2026:timestamp,pass,NA,results_party_2026,horodatage et capture présents
+2026-12-07T22:08:57.077Z,results_party_2026:provenance,pass,NA,results_party_2026,chaque source appartient au catalogue
+2026-12-07T22:08:57.078Z,results_party_2026:votes,pass,NA,results_party_2026,comptage entier non négatif
+2026-12-07T22:08:57.079Z,turnout:timestamp,pass,NA,turnout,horodatage et capture présents
+2026-12-07T22:08:57.084Z,turnout:provenance,pass,NA,turnout,chaque source appartient au catalogue
+2026-12-07T22:08:57.086Z,turnout:key,pass,NA,turnout,election_id × district_id × snapshot_id
+2026-12-07T22:08:57.087Z,turnout:registered,pass,NA,turnout,comptage entier non négatif
+2026-12-07T22:08:57.088Z,turnout:valid_ballots,pass,NA,turnout,comptage entier non négatif
+2026-12-07T22:08:57.089Z,turnout:rejected_ballots,pass,NA,turnout,comptage entier non négatif
+2026-12-07T22:08:57.090Z,turnout:votes_cast,pass,NA,turnout,comptage entier non négatif
+2026-12-07T22:08:57.090Z,turnout:polls_counted,pass,NA,turnout,comptage entier non négatif
+2026-12-07T22:08:57.091Z,turnout:polls_total,pass,NA,turnout,comptage entier non négatif
+2026-12-07T22:08:57.099Z,turnout:ballots,pass,NA,turnout,0 non-concordances; valides + rejetés = exprimés quand applicable
+2026-12-07T22:08:57.100Z,turnout:turnout,pass,NA,turnout,taux recalculé cohérent
+2026-12-07T22:08:57.101Z,turnout_history:timestamp,pass,NA,turnout_history,horodatage et capture présents
+2026-12-07T22:08:57.106Z,turnout_history:provenance,pass,NA,turnout_history,chaque source appartient au catalogue
+2026-12-07T22:08:57.107Z,turnout_history:registered,pass,NA,turnout_history,comptage entier non négatif
+2026-12-07T22:08:57.107Z,turnout_history:valid_ballots,pass,NA,turnout_history,comptage entier non négatif
+2026-12-07T22:08:57.108Z,turnout_history:rejected_ballots,pass,NA,turnout_history,comptage entier non négatif
+2026-12-07T22:08:57.109Z,turnout_history:votes_cast,pass,NA,turnout_history,comptage entier non négatif
+2026-12-07T22:08:57.110Z,turnout_history:polls_counted,pass,NA,turnout_history,comptage entier non négatif
+2026-12-07T22:08:57.110Z,turnout_history:polls_total,pass,NA,turnout_history,comptage entier non négatif
+2026-12-07T22:08:57.118Z,turnout_history:ballots,pass,NA,turnout_history,0 non-concordances; valides + rejetés = exprimés quand applicable
+2026-12-07T22:08:57.119Z,turnout_history:turnout,pass,NA,turnout_history,taux recalculé cohérent
+2026-12-07T22:08:57.137Z,candidate_vote_totals,pass,NA,results_candidate,sommes des candidats = bulletins valides finaux
+2026-12-07T22:08:57.777Z,polling_vote_totals,pass,NA,polling_units,0 unités dont les votes ne concordent pas
+2026-12-07T22:08:57.781Z,polling_links,warning,NA,polling_division_results,23189 appariements laissés non résolus
+2026-12-07T22:08:57.786Z,crosswalk_fractions,pass,NA,district_crosswalk_2017_2026,"fractions dans [0,1], tolérance numérique 1e-6"
+2026-12-07T22:08:57.794Z,results_candidate:shares,pass,NA,results_candidate,parts recalculées concordantes
+2026-12-07T22:08:57.799Z,historical_candidate_results:shares,pass,NA,historical_candidate_results,parts recalculées concordantes
+2026-12-07T22:08:57.801Z,calendar_dates,pass,NA,election_calendar_2026,dates de calendrier valides
+2026-12-07T22:08:57.803Z,2026_candidates,pass,NA,candidates,Contrôle de référence daté : 908 au 3 octobre 2026; une rectification ultérieure doit être revue.
+2026-12-07T22:08:57.804Z,2026_candidate_districts,pass,NA,candidates,127 circonscriptions officielles
+2026-12-07T22:08:57.806Z,2026_map_count,pass,NA,electoral_districts,127 circonscriptions dans la liste officielle
+2026-12-07T22:08:57.807Z,result_status,pass,NA,results_candidate,final uniquement selon source
+2026-12-07T22:08:57.808Z,no_preliminary_elected,pass,NA,results_candidate,aucune élection annoncée sur la base d’un fichier préliminaire
+2026-12-07T22:09:08.649Z,by_elections:timestamp,pass,NA,by_elections,horodatage et capture présents
+2026-12-07T22:09:08.656Z,by_elections:provenance,pass,NA,by_elections,chaque source appartient au catalogue
+2026-12-07T22:09:08.657Z,by_elections:registered,pass,NA,by_elections,comptage entier non négatif
+2026-12-07T22:09:08.658Z,by_elections:valid_ballots,pass,NA,by_elections,comptage entier non négatif
+2026-12-07T22:09:08.659Z,by_elections:rejected_ballots,pass,NA,by_elections,comptage entier non négatif
+2026-12-07T22:09:08.659Z,by_elections:votes_cast,pass,NA,by_elections,comptage entier non négatif
+2026-12-07T22:09:08.660Z,by_elections:polls_counted,pass,NA,by_elections,comptage entier non négatif
+2026-12-07T22:09:08.661Z,by_elections:polls_total,pass,NA,by_elections,comptage entier non négatif
+2026-12-07T22:09:08.669Z,by_elections:ballots,pass,NA,by_elections,0 non-concordances; valides + rejetés = exprimés quand applicable
+2026-12-07T22:09:08.670Z,by_elections:turnout,pass,NA,by_elections,taux recalculé cohérent
+2026-12-07T22:09:08.671Z,candidate_statistics:timestamp,pass,NA,candidate_statistics,horodatage et capture présents
+2026-12-07T22:09:08.675Z,candidate_statistics:provenance,pass,NA,candidate_statistics,chaque source appartient au catalogue
+2026-12-07T22:09:08.676Z,candidates:timestamp,pass,NA,candidates,horodatage et capture présents
+2026-12-07T22:09:08.682Z,candidates:provenance,pass,NA,candidates,chaque source appartient au catalogue
+2026-12-07T22:09:08.687Z,candidates:key,pass,NA,candidates,candidate_id × snapshot_id
+2026-12-07T22:09:08.688Z,candidates_2012:timestamp,pass,NA,candidates_2012,horodatage et capture présents
+2026-12-07T22:09:08.693Z,candidates_2012:provenance,pass,NA,candidates_2012,chaque source appartient au catalogue
+2026-12-07T22:09:08.694Z,candidates_2012:key,pass,NA,candidates_2012,candidate_id × snapshot_id
+2026-12-07T22:09:08.695Z,district_crosswalk_2017_2026:timestamp,pass,NA,district_crosswalk_2017_2026,horodatage et capture présents
+2026-12-07T22:09:08.700Z,district_crosswalk_2017_2026:provenance,pass,NA,district_crosswalk_2017_2026,chaque source appartient au catalogue
+2026-12-07T22:09:08.701Z,district_indicators:timestamp,pass,NA,district_indicators,horodatage et capture présents
+2026-12-07T22:09:08.705Z,district_indicators:provenance,pass,NA,district_indicators,chaque source appartient au catalogue
+2026-12-07T22:09:08.706Z,district_map_changes_spatial:timestamp,pass,NA,district_map_changes_spatial,horodatage et capture présents
+2026-12-07T22:09:08.711Z,district_map_changes_spatial:provenance,pass,NA,district_map_changes_spatial,chaque source appartient au catalogue
+2026-12-07T22:09:08.712Z,election_calendar_2026:timestamp,pass,NA,election_calendar_2026,horodatage et capture présents
+2026-12-07T22:09:08.717Z,election_calendar_2026:provenance,pass,NA,election_calendar_2026,chaque source appartient au catalogue
+2026-12-07T22:09:08.718Z,election_expense_limits:timestamp,pass,NA,election_expense_limits,horodatage et capture présents
+2026-12-07T22:09:08.722Z,election_expense_limits:provenance,pass,NA,election_expense_limits,chaque source appartient au catalogue
+2026-12-07T22:09:08.723Z,elections:timestamp,pass,NA,elections,horodatage et capture présents
+2026-12-07T22:09:08.728Z,elections:provenance,pass,NA,elections,chaque source appartient au catalogue
+2026-12-07T22:09:08.729Z,elections:key,pass,NA,elections,election_id × snapshot_id
+2026-12-07T22:09:08.730Z,elections:registered,pass,NA,elections,comptage entier non négatif
+2026-12-07T22:09:08.731Z,elections:valid_ballots,pass,NA,elections,comptage entier non négatif
+2026-12-07T22:09:08.731Z,elections:rejected_ballots,pass,NA,elections,comptage entier non négatif
+2026-12-07T22:09:08.732Z,elections:votes_cast,pass,NA,elections,comptage entier non négatif
+2026-12-07T22:09:08.733Z,elections:polls_counted,pass,NA,elections,comptage entier non négatif
+2026-12-07T22:09:08.734Z,elections:polls_total,pass,NA,elections,comptage entier non négatif
+2026-12-07T22:09:08.741Z,elections:ballots,pass,NA,elections,0 non-concordances; valides + rejetés = exprimés quand applicable
+2026-12-07T22:09:08.742Z,elections:turnout,pass,NA,elections,taux recalculé cohérent
+2026-12-07T22:09:08.743Z,electoral_district_geometries:timestamp,pass,NA,electoral_district_geometries,horodatage et capture présents
+2026-12-07T22:09:08.748Z,electoral_district_geometries:provenance,pass,NA,electoral_district_geometries,chaque source appartient au catalogue
+2026-12-07T22:09:08.749Z,electoral_districts:timestamp,pass,NA,electoral_districts,horodatage et capture présents
+2026-12-07T22:09:08.753Z,electoral_districts:provenance,pass,NA,electoral_districts,chaque source appartient au catalogue
+2026-12-07T22:09:08.755Z,electoral_districts:key,pass,NA,electoral_districts,district_id × snapshot_id
+2026-12-07T22:09:08.755Z,finance_source_tables:timestamp,pass,NA,finance_source_tables,horodatage et capture présents
+2026-12-07T22:09:08.765Z,finance_source_tables:provenance,pass,NA,finance_source_tables,chaque source appartient au catalogue
+2026-12-07T22:09:08.766Z,financial_document_index:timestamp,pass,NA,financial_document_index,horodatage et capture présents
+2026-12-07T22:09:08.771Z,financial_document_index:provenance,pass,NA,financial_document_index,chaque source appartient au catalogue
+2026-12-07T22:09:08.771Z,historical_candidate_results:timestamp,pass,NA,historical_candidate_results,horodatage et capture présents
+2026-12-07T22:09:08.776Z,historical_candidate_results:provenance,pass,NA,historical_candidate_results,chaque source appartient au catalogue
+2026-12-07T22:09:08.777Z,historical_candidate_results:votes,pass,NA,historical_candidate_results,comptage entier non négatif
+2026-12-07T22:09:08.778Z,historical_district_results:timestamp,pass,NA,historical_district_results,horodatage et capture présents
+2026-12-07T22:09:08.783Z,historical_district_results:provenance,pass,NA,historical_district_results,chaque source appartient au catalogue
+2026-12-07T22:09:08.783Z,historical_district_results:registered,pass,NA,historical_district_results,comptage entier non négatif
+2026-12-07T22:09:08.784Z,historical_district_results:valid_ballots,pass,NA,historical_district_results,comptage entier non négatif
+2026-12-07T22:09:08.785Z,historical_district_results:rejected_ballots,pass,NA,historical_district_results,comptage entier non négatif
+2026-12-07T22:09:08.786Z,historical_district_results:votes_cast,pass,NA,historical_district_results,comptage entier non négatif
+2026-12-07T22:09:08.786Z,historical_district_results:polls_counted,pass,NA,historical_district_results,comptage entier non négatif
+2026-12-07T22:09:08.787Z,historical_district_results:polls_total,pass,NA,historical_district_results,comptage entier non négatif
+2026-12-07T22:09:08.794Z,historical_district_results:ballots,pass,NA,historical_district_results,0 non-concordances; valides + rejetés = exprimés quand applicable
+2026-12-07T22:09:08.795Z,historical_district_results:turnout,pass,NA,historical_district_results,taux recalculé cohérent
+2026-12-07T22:09:08.796Z,historical_party_results:timestamp,pass,NA,historical_party_results,horodatage et capture présents
+2026-12-07T22:09:08.800Z,historical_party_results:provenance,pass,NA,historical_party_results,chaque source appartient au catalogue
+2026-12-07T22:09:08.801Z,historical_party_results:votes,pass,NA,historical_party_results,comptage entier non négatif
+2026-12-07T22:09:08.802Z,historical_turnout:timestamp,pass,NA,historical_turnout,horodatage et capture présents
+2026-12-07T22:09:08.807Z,historical_turnout:provenance,pass,NA,historical_turnout,chaque source appartient au catalogue
+2026-12-07T22:09:08.807Z,historical_turnout:registered,pass,NA,historical_turnout,comptage entier non négatif
+2026-12-07T22:09:08.808Z,historical_turnout:valid_ballots,pass,NA,historical_turnout,comptage entier non négatif
+2026-12-07T22:09:08.809Z,historical_turnout:rejected_ballots,pass,NA,historical_turnout,comptage entier non négatif
+2026-12-07T22:09:08.810Z,historical_turnout:votes_cast,pass,NA,historical_turnout,comptage entier non négatif
+2026-12-07T22:09:08.810Z,historical_turnout:polls_counted,pass,NA,historical_turnout,comptage entier non négatif
+2026-12-07T22:09:08.811Z,historical_turnout:polls_total,pass,NA,historical_turnout,comptage entier non négatif
+2026-12-07T22:09:08.818Z,historical_turnout:ballots,pass,NA,historical_turnout,0 non-concordances; valides + rejetés = exprimés quand applicable
+2026-12-07T22:09:08.819Z,historical_turnout:turnout,pass,NA,historical_turnout,taux recalculé cohérent
+2026-12-07T22:09:08.820Z,parties:timestamp,pass,NA,parties,horodatage et capture présents
+2026-12-07T22:09:08.824Z,parties:provenance,pass,NA,parties,chaque source appartient au catalogue
+2026-12-07T22:09:08.825Z,party_authorization_history:timestamp,pass,NA,party_authorization_history,horodatage et capture présents
+2026-12-07T22:09:08.830Z,party_authorization_history:provenance,pass,NA,party_authorization_history,chaque source appartient au catalogue
+2026-12-07T22:09:08.831Z,party_officials:timestamp,pass,NA,party_officials,horodatage et capture présents
+2026-12-07T22:09:08.835Z,party_officials:provenance,pass,NA,party_officials,chaque source appartient au catalogue
+2026-12-07T22:09:08.836Z,party_public_funding:timestamp,pass,NA,party_public_funding,horodatage et capture présents
+2026-12-07T22:09:08.841Z,party_public_funding:provenance,pass,NA,party_public_funding,chaque source appartient au catalogue
+2026-12-07T22:09:08.842Z,political_contributions_aggregated:timestamp,pass,NA,political_contributions_aggregated,horodatage et capture présents
+2026-12-07T22:09:08.846Z,political_contributions_aggregated:provenance,pass,NA,political_contributions_aggregated,chaque source appartient au catalogue
+2026-12-07T22:09:08.847Z,political_contributions_city:timestamp,pass,NA,political_contributions_city,horodatage et capture présents
+2026-12-07T22:09:08.853Z,political_contributions_city:provenance,pass,NA,political_contributions_city,chaque source appartient au catalogue
+2026-12-07T22:09:08.854Z,polling_candidate_links:timestamp,pass,NA,polling_candidate_links,horodatage et capture présents
+2026-12-07T22:09:08.859Z,polling_candidate_links:provenance,pass,NA,polling_candidate_links,chaque source appartient au catalogue
+2026-12-07T22:09:08.868Z,polling_division_results:timestamp,pass,NA,polling_division_results,horodatage et capture présents
+2026-12-07T22:09:08.949Z,polling_division_results:provenance,pass,NA,polling_division_results,chaque source appartient au catalogue
+2026-12-07T22:09:10.074Z,polling_division_results:key,pass,NA,polling_division_results,polling_unit_id × candidate_id × snapshot_id
+2026-12-07T22:09:10.090Z,polling_division_results:votes,pass,NA,polling_division_results,comptage entier non négatif
+2026-12-07T22:09:10.092Z,polling_summary_fields:timestamp,pass,NA,polling_summary_fields,horodatage et capture présents
+2026-12-07T22:09:10.105Z,polling_summary_fields:provenance,pass,NA,polling_summary_fields,chaque source appartient au catalogue
+2026-12-07T22:09:10.109Z,polling_units:timestamp,pass,NA,polling_units,horodatage et capture présents
+2026-12-07T22:09:10.126Z,polling_units:provenance,pass,NA,polling_units,chaque source appartient au catalogue
+2026-12-07T22:09:10.220Z,polling_units:key,pass,NA,polling_units,polling_unit_id × snapshot_id
+2026-12-07T22:09:10.222Z,polling_units:registered,pass,NA,polling_units,comptage entier non négatif
+2026-12-07T22:09:10.224Z,polling_units:valid_ballots,pass,NA,polling_units,comptage entier non négatif
+2026-12-07T22:09:10.226Z,polling_units:rejected_ballots,pass,NA,polling_units,comptage entier non négatif
+2026-12-07T22:09:10.228Z,polling_units:votes_cast,pass,NA,polling_units,comptage entier non négatif
+2026-12-07T22:09:10.238Z,polling_units:ballots,pass,NA,polling_units,0 non-concordances; valides + rejetés = exprimés quand applicable
+2026-12-07T22:09:10.239Z,registered_electors:timestamp,pass,NA,registered_electors,horodatage et capture présents
+2026-12-07T22:09:10.244Z,registered_electors:provenance,pass,NA,registered_electors,chaque source appartient au catalogue
+2026-12-07T22:09:10.246Z,registered_electors:key,pass,NA,registered_electors,election_id × district_id × snapshot_id
+2026-12-07T22:09:10.248Z,result_source_fields:timestamp,pass,NA,result_source_fields,horodatage et capture présents
+2026-12-07T22:09:10.266Z,result_source_fields:provenance,pass,NA,result_source_fields,chaque source appartient au catalogue
+2026-12-07T22:09:10.267Z,results_candidate:timestamp,pass,NA,results_candidate,horodatage et capture présents
+2026-12-07T22:09:10.274Z,results_candidate:provenance,pass,NA,results_candidate,chaque source appartient au catalogue
+2026-12-07T22:09:10.290Z,results_candidate:key,pass,NA,results_candidate,election_id × district_id × candidate_id × snapshot_id
+2026-12-07T22:09:10.291Z,results_candidate:votes,pass,NA,results_candidate,comptage entier non négatif
+2026-12-07T22:09:10.292Z,results_candidate_2026:timestamp,pass,NA,results_candidate_2026,horodatage et capture présents
+2026-12-07T22:09:10.299Z,results_candidate_2026:provenance,pass,NA,results_candidate_2026,chaque source appartient au catalogue
+2026-12-07T22:09:10.300Z,results_candidate_2026:votes,pass,NA,results_candidate_2026,comptage entier non négatif
+2026-12-07T22:09:10.301Z,results_party:timestamp,pass,NA,results_party,horodatage et capture présents
+2026-12-07T22:09:10.306Z,results_party:provenance,pass,NA,results_party,chaque source appartient au catalogue
+2026-12-07T22:09:10.307Z,results_party:key,pass,NA,results_party,election_id × party_id × snapshot_id
+2026-12-07T22:09:10.308Z,results_party:votes,pass,NA,results_party,comptage entier non négatif
+2026-12-07T22:09:10.309Z,results_party_2026:timestamp,pass,NA,results_party_2026,horodatage et capture présents
+2026-12-07T22:09:10.314Z,results_party_2026:provenance,pass,NA,results_party_2026,chaque source appartient au catalogue
+2026-12-07T22:09:10.315Z,results_party_2026:votes,pass,NA,results_party_2026,comptage entier non négatif
+2026-12-07T22:09:10.316Z,turnout:timestamp,pass,NA,turnout,horodatage et capture présents
+2026-12-07T22:09:10.321Z,turnout:provenance,pass,NA,turnout,chaque source appartient au catalogue
+2026-12-07T22:09:10.323Z,turnout:key,pass,NA,turnout,election_id × district_id × snapshot_id
+2026-12-07T22:09:10.325Z,turnout:registered,pass,NA,turnout,comptage entier non négatif
+2026-12-07T22:09:10.325Z,turnout:valid_ballots,pass,NA,turnout,comptage entier non négatif
+2026-12-07T22:09:10.326Z,turnout:rejected_ballots,pass,NA,turnout,comptage entier non négatif
+2026-12-07T22:09:10.327Z,turnout:votes_cast,pass,NA,turnout,comptage entier non négatif
+2026-12-07T22:09:10.328Z,turnout:polls_counted,pass,NA,turnout,comptage entier non négatif
+2026-12-07T22:09:10.329Z,turnout:polls_total,pass,NA,turnout,comptage entier non négatif
+2026-12-07T22:09:10.336Z,turnout:ballots,pass,NA,turnout,0 non-concordances; valides + rejetés = exprimés quand applicable
+2026-12-07T22:09:10.337Z,turnout:turnout,pass,NA,turnout,taux recalculé cohérent
+2026-12-07T22:09:10.338Z,turnout_history:timestamp,pass,NA,turnout_history,horodatage et capture présents
+2026-12-07T22:09:10.343Z,turnout_history:provenance,pass,NA,turnout_history,chaque source appartient au catalogue
+2026-12-07T22:09:10.344Z,turnout_history:registered,pass,NA,turnout_history,comptage entier non négatif
+2026-12-07T22:09:10.345Z,turnout_history:valid_ballots,pass,NA,turnout_history,comptage entier non négatif
+2026-12-07T22:09:10.346Z,turnout_history:rejected_ballots,pass,NA,turnout_history,comptage entier non négatif
+2026-12-07T22:09:10.346Z,turnout_history:votes_cast,pass,NA,turnout_history,comptage entier non négatif
+2026-12-07T22:09:10.347Z,turnout_history:polls_counted,pass,NA,turnout_history,comptage entier non négatif
+2026-12-07T22:09:10.348Z,turnout_history:polls_total,pass,NA,turnout_history,comptage entier non négatif
+2026-12-07T22:09:10.356Z,turnout_history:ballots,pass,NA,turnout_history,0 non-concordances; valides + rejetés = exprimés quand applicable
+2026-12-07T22:09:10.357Z,turnout_history:turnout,pass,NA,turnout_history,taux recalculé cohérent
+2026-12-07T22:09:10.379Z,candidate_vote_totals,pass,NA,results_candidate,sommes des candidats = bulletins valides finaux
+2026-12-07T22:09:11.047Z,polling_vote_totals,pass,NA,polling_units,0 unités dont les votes ne concordent pas
+2026-12-07T22:09:11.051Z,polling_links,warning,NA,polling_division_results,23189 appariements laissés non résolus
+2026-12-07T22:09:11.056Z,crosswalk_fractions,pass,NA,district_crosswalk_2017_2026,"fractions dans [0,1], tolérance numérique 1e-6"
+2026-12-07T22:09:11.066Z,results_candidate:shares,pass,NA,results_candidate,parts recalculées concordantes
+2026-12-07T22:09:11.072Z,historical_candidate_results:shares,pass,NA,historical_candidate_results,parts recalculées concordantes
+2026-12-07T22:09:11.073Z,calendar_dates,pass,NA,election_calendar_2026,dates de calendrier valides
+2026-12-07T22:09:11.075Z,2026_candidates,pass,NA,candidates,Contrôle de référence daté : 908 au 3 octobre 2026; une rectification ultérieure doit être revue.
+2026-12-07T22:09:11.076Z,2026_candidate_districts,pass,NA,candidates,127 circonscriptions officielles
+2026-12-07T22:09:11.079Z,2026_map_count,pass,NA,electoral_districts,127 circonscriptions dans la liste officielle
+2026-12-07T22:09:11.080Z,result_status,pass,NA,results_candidate,final uniquement selon source
+2026-12-07T22:09:11.081Z,no_preliminary_elected,pass,NA,results_candidate,aucune élection annoncée sur la base d’un fichier préliminaire
